@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="vililov: Семён, 15, Красноярск. LSPosed-моды для ColorOS 17">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="0.55" stop-color="#0f1730"/>
+      <stop offset="1" stop-color="#151b38"/>
+    </linearGradient>
+
+    <linearGradient id="title" x1="72" y1="90" x2="430" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+
+    <linearGradient id="pillStroke" x1="820" y1="98" x2="1124" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#c4b5fd" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <radialGradient id="cyanBlob" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetBlob" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeBlob" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fb923c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect width="1200" height="320" rx="28"/>
+    </clipPath>
+
+    <style>
+      .float { animation: float 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .dot { animation: bounce 1.9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .d2 { animation-delay: 0.18s; }
+      .d3 { animation-delay: 0.36s; }
+      .d4 { animation-delay: 0.54s; }
+      .glow { animation: glow 5s ease-in-out infinite; opacity: 0.75; }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes bounce {
+        0%, 100% { transform: translateY(0) scale(1); opacity: 0.45; }
+        45% { transform: translateY(-13px) scale(1.25); opacity: 1; }
+      }
+      @keyframes glow {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 0.95; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .float, .dot, .glow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <circle cx="980" cy="60" r="280" fill="url(#cyanBlob)"/>
+    <circle cx="1120" cy="300" r="320" fill="url(#violetBlob)"/>
+    <circle cx="740" cy="-40" r="220" fill="url(#orangeBlob)"/>
+
+    <!-- left copy -->
+    <text x="72" y="74" fill="#7dd3fc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="3.2">LSPOSED · COLOROS 17 · ROOT</text>
+
+    <text x="68" y="168" fill="url(#title)" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-3">vililov</text>
+
+    <text x="72" y="216" fill="#e2e8f0" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600">Семён, 15 · Красноярск</text>
+
+    <text x="72" y="250" fill="#94a3b8" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17">Лаунчер, громкость и fluid cloud: чтобы ColorOS двигалась приятнее.</text>
+
+    <!-- tags -->
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace" font-size="13" fill="#cbd5e1" text-anchor="middle">
+      <rect x="72" y="274" width="66" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="105" y="294">Java</text>
+
+      <rect x="148" y="274" width="92" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="194" y="294">LSPosed</text>
+
+      <rect x="250" y="274" width="138" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="319" y="294">OnePlus 13R</text>
+
+      <rect x="398" y="274" width="66" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="431" y="294">root</text>
+    </g>
+
+    <!-- right: search pill + page dots -->
+    <g class="float">
+      <rect x="822" y="98" width="306" height="82" rx="41" fill="#0b1226" fill-opacity="0.55" stroke="url(#pillStroke)" stroke-width="2"/>
+      <rect x="830" y="106" width="290" height="66" rx="33" fill="#ffffff" fill-opacity="0.045"/>
+
+      <g fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round">
+        <circle cx="888" cy="138" r="13"/>
+        <path d="M 898 148 L 912 162"/>
+      </g>
+      <text x="934" y="147" fill="#e2e8f0" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" opacity="0.92">поиск</text>
+    </g>
+
+    <g fill="#7dd3fc">
+      <circle class="dot" cx="882" cy="220" r="5"/>
+      <circle class="dot d2" cx="922" cy="220" r="5"/>
+      <circle class="dot d3" cx="962" cy="220" r="5"/>
+      <circle class="dot d4" cx="1002" cy="220" r="5"/>
+    </g>
+
+    <!-- corner accent -->
+    <g class="glow">
+      <circle cx="1136" cy="52" r="4" fill="#7dd3fc"/>
+      <circle cx="1136" cy="52" r="12" fill="#7dd3fc" fill-opacity="0.18"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+</svg>
