@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="vililov: Семён, 15, Красноярск. LSPosed-моды для ColorOS 17" width="100%">
+  <img src="./banner.svg" alt="vililov: Семён, 15, Красноярск. Пружиню ColorOS 17 через LSPosed" width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="https://steamcommunity.com/profiles/76561199822313758/"><img src="https://img.shields.io/badge/Steam-профиль-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
 </p>
 
-## Привет
+## Кто я
 
 ```yaml
 ник: vililov
@@ -21,17 +21,17 @@ telegram: https://t.me/vililov
 канал: https://t.me/infovililov
 ```
 
-Мне 15, и я ковыряю ColorOS 17 на своём OnePlus 13R. Пишу LSPosed-модули,
-чтобы система двигалась приятнее: пружинки, отскоки, плавные заливки. Всё
-проверено на телефоне, местами собрано вайб-кодингом.
+Мне 15, живу в Красноярске. Ковыряю ColorOS 17 на OnePlus 13R с root'ом и пишу
+LSPosed-моды, чтобы система двигалась живее: пружинки, отскоки, плавные заливки.
+Проверяю всё на своём телефоне, так что на другом устройстве может не завестись.
 
-## Модули
+## Моды
 
 | Репозиторий | Что делает |
 | --- | --- |
-| **[cos17-swipe-bounce](https://github.com/vililov/cos17-swipe-bounce)** | Пилюля поиска в лаунчере делает микро-отскок при свайпе рабочих столов. |
-| **[cos17-volume-anim](https://github.com/vililov/cos17-volume-anim)** | Ползунок громкости выезжает с пружинной анимацией. |
-| **[cos17-fluid-fill](https://github.com/vililov/cos17-fluid-fill)** | Заливка fluid cloud-карточки и небольшой твик для капсулы. |
+| [cos17-swipe-bounce](https://github.com/vililov/cos17-swipe-bounce) | Пилюля поиска в лаунчере делает микро-отскок при свайпе рабочих столов. |
+| [cos17-volume-anim](https://github.com/vililov/cos17-volume-anim) | Ползунок громкости выезжает с пружинной анимацией. |
+| [cos17-fluid-fill](https://github.com/vililov/cos17-fluid-fill) | Заливка fluid cloud-карточки и небольшой твик для капсулы. |
 
 ## Стек
 
@@ -48,4 +48,4 @@ telegram: https://t.me/vililov
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vililov&theme=tokyonight" alt="Статистика GitHub">
 </p>
 
-<p align="center"><sub>Если система не пружинит, значит, пружину ещё не прикрутили.</sub></p>
+<p align="center"><sub>Собрано на OnePlus 13R. Пружинки прилагаются.</sub></p>
