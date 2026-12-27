@@ -20,6 +20,8 @@
 ### Репозитории
 
 <!-- repos:start -->
+- [cattery-demo](https://github.com/vililov/cattery-demo): Demo cattery site (early version, AI-generated texts)
+- [cos17-qs-float](https://github.com/vililov/cos17-qs-float)
 - [cos17-fluid-fill](https://github.com/vililov/cos17-fluid-fill): Заливка fluid cloud-карточки и твик капсулы
 - [cos17-volume-anim](https://github.com/vililov/cos17-volume-anim): Пружинное появление ползунка громкости
 - [cos17-swipe-bounce](https://github.com/vililov/cos17-swipe-bounce): Отскок пилюли поиска в лаунчере при свайпе рабочих столов
