@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="vililov: Семён, 15, Красноярск. Пружиню ColorOS 17 через LSPosed" width="100%">
+  <img src="./banner-v2.svg" alt="vililov: Семён, 15, Красноярск. Пружиню ColorOS 17 через LSPosed" width="100%">
 </p>
 
 <p align="center">
