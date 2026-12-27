@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="vililov" width="100%">
+  <img src="./title.svg" alt="vililov" width="100%">
 </p>
 
 <table>
@@ -17,11 +17,13 @@
 </tr>
 </table>
 
-### Моды
+### Репозитории
 
-- [cos17-swipe-bounce](https://github.com/vililov/cos17-swipe-bounce): отскок пилюли поиска в лаунчере при свайпе рабочих столов
-- [cos17-volume-anim](https://github.com/vililov/cos17-volume-anim): пружинное появление ползунка громкости
-- [cos17-fluid-fill](https://github.com/vililov/cos17-fluid-fill): заливка fluid cloud-карточки и твик капсулы
+<!-- repos:start -->
+- [cos17-fluid-fill](https://github.com/vililov/cos17-fluid-fill): Заливка fluid cloud-карточки и твик капсулы
+- [cos17-volume-anim](https://github.com/vililov/cos17-volume-anim): Пружинное появление ползунка громкости
+- [cos17-swipe-bounce](https://github.com/vililov/cos17-swipe-bounce): Отскок пилюли поиска в лаунчере при свайпе рабочих столов
+<!-- repos:end -->
 
 <p align="center">
   <img src="./tuturu.gif" alt="Tuturu" width="110">
